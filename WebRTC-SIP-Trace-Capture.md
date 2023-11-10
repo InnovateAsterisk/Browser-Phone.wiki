@@ -24,7 +24,7 @@ _Note: Mine is oriented to the right of the existing page. Yours my be at the bo
 
 <img width="1094" alt="image" src="https://github.com/InnovateAsterisk/Browser-Phone/assets/58937573/3d538982-59db-47de-815b-d446abf0371a">
 
-5. When you select(click) the line, you will see another set a tabs, appear on the right hand side. Click on _**Messages**_. These are the SIP messages parsed between the browser and the server, in plain text. The Red arrow pointing up indicates that the messages was sent, while the blue arrow pointing down indicates that the message was received.
+5. When you select(click) the line, you will see another set of tabs, appear on the right hand side. Click on _**Messages**_. These are the SIP messages parsed between the browser and the server, in plain text. The Red arrow pointing up indicates that the messages was sent, while the blue arrow pointing down indicates that the message was received.
 
   
 
